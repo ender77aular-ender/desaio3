@@ -4,7 +4,7 @@ nav a{
 	border-radius: 3px !important;
 }
 nav a:hover{
-	background: orange !important;
+	background: rgb(183, 0, 255) !important;
 }
 nav ul{
 	position: absolute;
@@ -13,19 +13,19 @@ nav ul{
 
 }
 nav{
-	height: 100px;
+	height: 150px;
 }
 nav img{
-	padding-top: 20px;
+	padding-top: 30px;
 }
 #sesion-cadi .input-group{
-	margin-bottom: 20px;
+	margin-bottom: 30px;
 }
 .panel{
-	margin-top: 20px;
+	margin-top: 30px;
 }
 .col-sm-8{
-	padding-top: 100px;
+	padding-top: 150px;
 }
 #servicios{
 	background: rgb(0,84,143);
@@ -35,7 +35,7 @@ nav img{
 	height: 250px;
 }
 #servicios article:hover{
-	background: orange;
+	background: rgb(255, 0, 255);
 	}
 main{
 	margin-top: 100px;
